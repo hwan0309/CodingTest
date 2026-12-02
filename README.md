@@ -12,3 +12,19 @@
 
 - 프로그래머스·LeetCode 풀이는 BaekjoonHub/LeetHub로 자동 커밋합니다.
 - LeetHub가 저장소 루트에 만드는 문제 폴더를 `LeetCode/`로 옮기는 GitHub Actions 워크플로우를 직접 작성해 사용하고 있습니다. ([move-leetcode.yml](.github/workflows/move-leetcode.yml))
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/hwan0309/Python_/tree/main/0070-climbing-stairs/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/hwan0309/Python_/tree/main/0070-climbing-stairs/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0070-climbing-stairs](https://github.com/hwan0309/Python_/tree/main/0070-climbing-stairs/) | Easy |
+<!---LeetCode Topics End-->
