@@ -10,7 +10,7 @@ function solution(numbers) {
         }
     }
     
-    getPer("", numbers)
+    getPer(" ", numbers)
     
     function isPrime(num){
         if(num < 2) return false
